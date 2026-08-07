@@ -1,6 +1,6 @@
 import { Typewriter } from 'react-simple-typewriter';
 import { motion } from 'framer-motion';
-import { Download, Send, Mail, Phone } from 'lucide-react';
+import { Download, Eye, Send, Mail, Phone } from 'lucide-react';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import ParticleBackground from './ParticleBackground';
 
@@ -54,7 +54,11 @@ const Hero = () => {
             I build innovative technology solutions — from IoT safety systems to web applications — while pursuing B.Tech in Computer Science at Lovely Professional University.
           </p>
           <div className="hero-buttons">
-            <a href="/assets/resume.pdf" className="btn btn-primary" download>
+            <a href="/assets/resume.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+              <Eye size={18} />
+              View Resume
+            </a>
+            <a href="/assets/resume.pdf" download="Nishant_Kumar_Resume.pdf" className="btn btn-outline">
               <Download size={18} />
               Download Resume
             </a>
