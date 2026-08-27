@@ -9,14 +9,15 @@
   z-index: 1000;
   padding: 16px 0;
   transition: var(--transition-base);
-}
-
-.navbar.scrolled {
   background: var(--surface);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--glass-border);
+  border-bottom: 1px solid transparent;
+}
+
+.navbar.scrolled {
   padding: 10px 0;
+  border-bottom: 1px solid var(--glass-border);
   box-shadow: var(--shadow-md);
 }
 
