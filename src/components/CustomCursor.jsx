@@ -19,6 +19,8 @@ const CustomCursor = () => {
       setIsMobile(true);
       return;
     }
+    
+    document.body.classList.add('custom-cursor-active');
 
     const onMouseMove = (e) => {
       mousePos.current.x = e.clientX;
@@ -100,6 +102,7 @@ const CustomCursor = () => {
     requestRef.current = requestAnimationFrame(animate);
 
     return () => {
+      document.body.classList.remove('custom-cursor-active');
       window.removeEventListener('mousemove', onMouseMove);
       window.removeEventListener('mousedown', handleClick);
       window.removeEventListener('mouseover', onMouseOver);

@@ -1,8 +1,11 @@
 /* CustomCursor.css */
-@media (min-width: 769px) {
-  body, a, button, input, textarea, select {
-    cursor: none !important;
-  }
+body.custom-cursor-active, 
+body.custom-cursor-active a, 
+body.custom-cursor-active button, 
+body.custom-cursor-active input, 
+body.custom-cursor-active textarea, 
+body.custom-cursor-active select {
+  cursor: none !important;
 }
 
 .custom-cursor-container {
