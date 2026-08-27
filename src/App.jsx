@@ -18,12 +18,12 @@ function App() {
       <main>
         <Hero />
         <About />
-        <Education />
         <Skills />
         <Projects />
         <Experience />
         <Certifications />
         <Achievements />
+        <Education />
         <CodingProfiles />
         <Contact />
       </main>
