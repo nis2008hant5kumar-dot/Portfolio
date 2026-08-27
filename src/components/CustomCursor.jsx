@@ -43,10 +43,10 @@ const CustomCursor = () => {
     const handleClick = (e) => {
       setClicked(true);
       
-      const newSparks = Array.from({ length: 8 }).map((_, i) => {
-        const angle = (i * 360) / 8;
+      const newSparks = Array.from({ length: 12 }).map((_, i) => {
+        const angle = (i * 360) / 12;
         const radian = (angle * Math.PI) / 180;
-        const distance = 40 + Math.random() * 20; 
+        const distance = 80 + Math.random() * 60; 
         return {
           id: Date.now() + i,
           x: e.clientX,
@@ -64,7 +64,7 @@ const CustomCursor = () => {
 
       setTimeout(() => {
         setSparks((prev) => prev.filter((spark) => !newSparks.includes(spark)));
-      }, 800);
+      }, 1000);
     };
     
     const onMouseOver = (e) => {
