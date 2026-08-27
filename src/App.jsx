@@ -10,10 +10,13 @@ import Achievements from './components/Achievements'
 import CodingProfiles from './components/CodingProfiles'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import CustomCursor from './components/CustomCursor'
+
 
 function App() {
   return (
     <>
+      <CustomCursor />
       <Navbar />
       <main>
         <Hero />

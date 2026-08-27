@@ -1,0 +1,86 @@
+/* CustomCursor.css */
+@media (min-width: 769px) {
+  body, a, button, input, textarea, select {
+    cursor: none !important;
+  }
+}
+
+.custom-cursor-container {
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.custom-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  background-color: var(--accent);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  box-shadow: 0 0 10px var(--accent), 0 0 20px var(--accent);
+  transition: width 0.2s, height 0.2s, background-color 0.2s;
+  will-change: transform;
+}
+
+.custom-cursor-dot.clicked {
+  width: 16px;
+  height: 16px;
+  background-color: #fff;
+  box-shadow: 0 0 15px #fff, 0 0 30px #fff;
+}
+
+.custom-cursor-dot.hovering {
+  width: 12px;
+  height: 12px;
+  background-color: #fff;
+}
+
+.custom-cursor-circle {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--primary);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  transition: width 0.3s ease, height 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+  will-change: transform;
+  box-shadow: 0 0 15px rgba(79, 125, 245, 0.2);
+}
+
+.custom-cursor-circle.hovering {
+  width: 60px;
+  height: 60px;
+  background-color: rgba(79, 125, 245, 0.1);
+  border-color: var(--accent);
+}
+
+.spark {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  background-color: var(--accent);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9997;
+  animation: spark-anim 0.6s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+  box-shadow: 0 0 8px var(--accent);
+}
+
+@keyframes spark-anim {
+  0% {
+    transform: translate3d(calc(-50%), calc(-50%), 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(calc(-50% + var(--tx)), calc(-50% + var(--ty)), 0) scale(0);
+    opacity: 0;
+  }
+}

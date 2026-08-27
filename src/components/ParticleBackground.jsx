@@ -31,11 +31,12 @@ const ParticleBackground = () => {
       constructor() {
         this.x = Math.random() * canvas.width;
         this.y = Math.random() * canvas.height;
-        this.size = Math.random() * 2;
-        this.speedX = Math.random() * 0.5 - 0.25;
-        this.speedY = Math.random() * 0.5 - 0.25;
-        this.color = Math.random() > 0.5 ? '#4f7df5' : '#00d4ff';
-        this.opacity = Math.random() * 0.5 + 0.1;
+        this.size = Math.random() * 3 + 1.5; // Made larger
+        this.speedX = Math.random() * 0.6 - 0.3;
+        this.speedY = Math.random() * 0.6 - 0.3;
+        // Read CSS variable for primary/accent or use fixed visible colors
+        this.color = Math.random() > 0.5 ? '#4f7df5' : '#00b4d8';
+        this.opacity = Math.random() * 0.6 + 0.3; // Increased opacity
       }
       
       update() {
@@ -75,10 +76,10 @@ const ParticleBackground = () => {
           const dy = particlesArray[a].y - particlesArray[b].y;
           const distance = Math.sqrt(dx * dx + dy * dy);
           
-          if (distance < 120) {
-            const opacity = 1 - (distance / 120);
-            ctx.strokeStyle = `rgba(79, 125, 245, ${opacity * 0.2})`;
-            ctx.lineWidth = 1;
+          if (distance < 150) {
+            const opacity = 1 - (distance / 150);
+            ctx.strokeStyle = `rgba(79, 125, 245, ${opacity * 0.5})`;
+            ctx.lineWidth = 1.5;
             ctx.beginPath();
             ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
             ctx.lineTo(particlesArray[b].x, particlesArray[b].y);

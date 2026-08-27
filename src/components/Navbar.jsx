@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import ThemeToggle from './ThemeToggle';
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -14,7 +15,7 @@ const Navbar = () => {
       }
 
       // Update active section
-      const sections = ['hero', 'about', 'education', 'skills', 'projects', 'experience', 'certifications', 'achievements', 'coding-profiles', 'contact'];
+      const sections = ['hero', 'about', 'skills', 'projects', 'experience', 'certifications', 'achievements', 'education', 'coding-profiles', 'contact'];
       for (const section of sections) {
         const element = document.getElementById(section);
         if (element) {
@@ -33,12 +34,12 @@ const Navbar = () => {
 
   const navLinks = [
     { id: 'about', label: 'About' },
-    { id: 'education', label: 'Education' },
     { id: 'skills', label: 'Skills' },
     { id: 'projects', label: 'Projects' },
     { id: 'experience', label: 'Experience' },
     { id: 'certifications', label: 'Certs' },
     { id: 'achievements', label: 'Achievements' },
+    { id: 'education', label: 'Education' },
     { id: 'coding-profiles', label: 'Profiles' }
   ];
 
@@ -65,15 +66,18 @@ const Navbar = () => {
           </a>
         </div>
         
-        <button 
-          className={`hamburger ${menuOpen ? 'active' : ''}`} 
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle navigation menu"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '15px' }}>
+          <ThemeToggle />
+          <button 
+            className={`hamburger ${menuOpen ? 'active' : ''}`} 
+            onClick={() => setMenuOpen(!menuOpen)}
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </div>
     </nav>
   );
