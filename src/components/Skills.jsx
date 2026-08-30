@@ -21,9 +21,9 @@ const Skills = () => {
       iconClass: "prog",
       barClass: "prog-bar",
       skills: [
-        { name: "C Programming", percent: "75%" },
-        { name: "Python", percent: "60%" },
-        { name: "JavaScript", percent: "55%" }
+        { name: "C / C++", percent: "80%" },
+        { name: "Python", percent: "70%" },
+        { name: "JavaScript", percent: "65%" }
       ]
     },
     {
@@ -32,9 +32,9 @@ const Skills = () => {
       iconClass: "web",
       barClass: "web-bar",
       skills: [
-        { name: "HTML5", percent: "85%" },
-        { name: "CSS3", percent: "80%" },
-        { name: "Responsive Design", percent: "75%" }
+        { name: "React.js & Node.js", percent: "75%" },
+        { name: "HTML & CSS", percent: "85%" },
+        { name: "Express & Bootstrap", percent: "70%" }
       ]
     },
     {
@@ -43,8 +43,9 @@ const Skills = () => {
       iconClass: "db",
       barClass: "db-bar",
       skills: [
-        { name: "Firebase", percent: "60%" },
-        { name: "SQL Basics", percent: "45%" }
+        { name: "MySQL", percent: "65%" },
+        { name: "MongoDB", percent: "60%" },
+        { name: "Firebase", percent: "60%" }
       ]
     },
     {
@@ -53,22 +54,21 @@ const Skills = () => {
       iconClass: "tools",
       barClass: "tools-bar",
       skills: [
-        { name: "VS Code", percent: "85%" },
-        { name: "Git & GitHub", percent: "70%" },
-        { name: "ChatGPT & AI Tools", percent: "80%" },
-        { name: "Canva", percent: "65%" }
+        { name: "VS Code & Git", percent: "85%" },
+        { name: "GitHub", percent: "75%" },
+        { name: "Figma", percent: "70%" },
       ]
     },
     {
-      title: "Core Subjects",
-      icon: "📚",
+      title: "Soft Skills",
+      icon: "🤝",
       iconClass: "core",
       barClass: "core-bar",
       skills: [
-        { name: "Data Structures & Algorithms", percent: "60%" },
-        { name: "IoT Fundamentals", percent: "70%" },
-        { name: "AI Basics", percent: "55%" },
-        { name: "Problem Solving", percent: "65%" }
+        { name: "Problem Solving", percent: "85%" },
+        { name: "Team Collaboration", percent: "80%" },
+        { name: "Time Management", percent: "75%" },
+        { name: "Adaptability", percent: "80%" }
       ]
     }
   ];

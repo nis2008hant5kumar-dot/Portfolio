@@ -103,6 +103,85 @@ const Certifications = () => {
               <p className="cert-date">2025</p>
             </div>
           </motion.div>
+          {/* Cert 5 */}
+          <motion.div 
+            className="glass-card cert-card"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            variants={fadeUpVariant}
+            transition={{ delay: 0.4 }}
+          >
+            <div className="cert-image-wrapper" onClick={() => setSelectedImg('/assets/NaukriCampus_Certificate_Participation (1)_page-0001 (1).jpg')} style={{cursor: 'pointer'}}>
+              <img src="/assets/NaukriCampus_Certificate_Participation (1)_page-0001 (1).jpg" alt="Naukri Campus Certificate" loading="lazy" onError={(e) => { e.target.src = 'https://via.placeholder.com/600x400?text=Please+add+cert-naukri.jpg+to+public/assets' }} />
+              <div className="cert-image-overlay"></div>
+            </div>
+            <div className="cert-body">
+              <p className="cert-issuer">Naukri Campus</p>
+              <h3>Codequezt #32 - Coding Challenge</h3>
+              <p className="cert-date">July 2026</p>
+            </div>
+          </motion.div>
+
+          {/* Cert 6 */}
+          <motion.div 
+            className="glass-card cert-card"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            variants={fadeUpVariant}
+            transition={{ delay: 0.5 }}
+          >
+            <div className="cert-image-wrapper" onClick={() => setSelectedImg('/assets/CDP_UMS_CERTIFICATE_page-0001.jpg')} style={{cursor: 'pointer'}}>
+              <img src="/assets/CDP_UMS_CERTIFICATE_page-0001.jpg" alt="LPU Certificate" loading="lazy" onError={(e) => { e.target.src = 'https://via.placeholder.com/600x400?text=Please+add+cert-lpu.jpg+to+public/assets' }} />
+              <div className="cert-image-overlay"></div>
+            </div>
+            <div className="cert-body">
+              <p className="cert-issuer">Lovely Professional University</p>
+              <h3>Community Development Project Bonafide</h3>
+              <p className="cert-date">June-July 2026</p>
+            </div>
+          </motion.div>
+
+          {/* Cert 7 */}
+          <motion.div 
+            className="glass-card cert-card"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            variants={fadeUpVariant}
+            transition={{ delay: 0.6 }}
+          >
+            <div className="cert-image-wrapper" onClick={() => setSelectedImg('/assets/C_Programing_Certificate_page-0001.jpg')} style={{cursor: 'pointer'}}>
+              <img src="/assets/C_Programing_Certificate_page-0001.jpg" alt="neoColab Certificate" loading="lazy" onError={(e) => { e.target.src = 'https://via.placeholder.com/600x400?text=Please+add+cert-neocolab.jpg+to+public/assets' }} />
+              <div className="cert-image-overlay"></div>
+            </div>
+            <div className="cert-body">
+              <p className="cert-issuer">neoColab</p>
+              <h3>Computer Programming</h3>
+              <p className="cert-date">May 2026</p>
+            </div>
+          </motion.div>
+
+          {/* Cert 8 */}
+          <motion.div 
+            className="glass-card cert-card"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            variants={fadeUpVariant}
+            transition={{ delay: 0.7 }}
+          >
+            <div className="cert-image-wrapper" onClick={() => setSelectedImg('/assets/Nishant Kumar_FormId_28206204_Internship_Certificate_page-0001.jpg')} style={{cursor: 'pointer'}}>
+              <img src="/assets/Nishant Kumar_FormId_28206204_Internship_Certificate_page-0001.jpg" alt="Bleep Certificate" loading="lazy" onError={(e) => { e.target.src = 'https://via.placeholder.com/600x400?text=Please+add+cert-bleep.jpg+to+public/assets' }} />
+              <div className="cert-image-overlay"></div>
+            </div>
+            <div className="cert-body">
+              <p className="cert-issuer">Bleep</p>
+              <h3>Marketing Intern</h3>
+              <p className="cert-date">July 2026</p>
+            </div>
+          </motion.div>
         </div>
       </div>
 
@@ -124,7 +203,7 @@ const Certifications = () => {
               onClick={(e) => e.stopPropagation()}
             >
               <button className="image-modal-close" onClick={() => setSelectedImg(null)}>×</button>
-              <img src={selectedImg} alt="Certificate Full Size" />
+              <img src={selectedImg} alt="Certificate Full Size" onError={(e) => { e.target.src = 'https://via.placeholder.com/800x600?text=Image+File+Not+Found+in+/assets/' }} />
             </motion.div>
           </motion.div>
         )}

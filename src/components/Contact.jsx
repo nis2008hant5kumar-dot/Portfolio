@@ -44,7 +44,7 @@ const Contact = () => {
                 <div>
                   <p className="contact-label">Gmail</p>
                   <p className="contact-value">
-                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nishantkumarpoddar6@gmail.com" target="_blank" rel="noopener noreferrer">nishantkumarpoddar6@gmail.com</a>
+                    <a href="mailto:nis2008hant5kumar@gmail.com" target="_blank" rel="noopener noreferrer">nis2008hant5kumar@gmail.com</a>
                   </p>
                 </div>
               </div>
@@ -54,7 +54,9 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="contact-label">Phone</p>
-                  <p className="contact-value">+91 9060950094</p>
+                  <p className="contact-value">
+                    <a href="tel:+919006905094">+91 9006905094</a>
+                  </p>
                 </div>
               </div>
               <div className="contact-item">
@@ -63,7 +65,9 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="contact-label">Location</p>
-                  <p className="contact-value">Muzaffarpur, Bihar, India</p>
+                  <p className="contact-value">
+                    <a href="https://maps.app.goo.gl/smS4dt1VAD2fFApH9?g_st=ac" target="_blank" rel="noopener noreferrer">Muzaffarpur, Bihar, India</a>
+                  </p>
                 </div>
               </div>
               <div className="contact-item">
@@ -89,7 +93,9 @@ const Contact = () => {
             variants={fadeUpVariant}
             transition={{ delay: 0.1 }}
           >
-            <form className="contact-form" id="contact-form" action="https://formspree.io/f/placeholder" method="POST">
+            <form className="contact-form" id="contact-form" action="https://formsubmit.co/nis2008hant5kumar@gmail.com" method="POST">
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
               <div className="form-row">
                 <div className="form-group">
                   <label htmlFor="name">Your Name</label>

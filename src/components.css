@@ -19,6 +19,9 @@
   padding: 10px 0;
   border-bottom: 1px solid var(--glass-border);
   box-shadow: var(--shadow-md);
+  background: var(--bg-primary); /* Ensures opacity */
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
 }
 
 .nav-container {
@@ -86,6 +89,8 @@
 
 .nav-cta {
   margin-left: 12px;
+  color: #ffffff; /* Improved visibility */
+  font-weight: 700;
 }
 
 .hamburger {

@@ -57,10 +57,10 @@ const Education = () => {
             <div className="glass-card edu-card">
               <span className="edu-year">2023 — 2025</span>
               <h3>Senior Secondary (Class XII) — Science</h3>
-              <p className="edu-institution">Bihar Board</p>
+              <p className="edu-institution">Uchch Madhyamik Vidyalay</p>
               <div className="edu-details">
-                <span><Award size={16} /> Percentage: 72%</span>
-                <span><MapPin size={16} /> Bihar, India</span>
+                <span><Award size={16} /> Percentage: 81%</span>
+                <span><MapPin size={16} /> Bihar, Samastipur - 848125</span>
               </div>
             </div>
           </motion.div>
@@ -76,11 +76,12 @@ const Education = () => {
           >
             <div className="edu-dot"></div>
             <div className="glass-card edu-card">
-              <span className="edu-year">2023</span>
+              <span className="edu-year">2021 — 2023</span>
               <h3>Secondary (Class X)</h3>
-              <p className="edu-institution">CBSE</p>
+              <p className="edu-institution">Gurukul Senior Secondary School</p>
               <div className="edu-details">
-                <span><Award size={16} /> Percentage: 81%</span>
+                <span><Award size={16} /> Percentage: 79%</span>
+                <span><MapPin size={16} /> Bihar, Samastipur - 808104</span>
               </div>
             </div>
           </motion.div>
