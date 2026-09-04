@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Send } from 'lucide-react';
 import { FaLinkedin } from 'react-icons/fa';
@@ -8,6 +9,39 @@ const fadeUpVariant = {
 };
 
 const Contact = () => {
+  const [status, setStatus] = useState('');
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    const form = e.target;
+    const data = new FormData(form);
+
+    if (!data.get('name') || !data.get('email') || !data.get('subject') || !data.get('message')) {
+       setStatus('error');
+       return;
+    }
+
+    setStatus('sending');
+    try {
+      const response = await fetch('https://formspree.io/f/mjyvoapj', {
+        method: 'POST',
+        body: data,
+        headers: {
+            'Accept': 'application/json'
+        }
+      });
+      if (response.ok) {
+        setStatus('success');
+        form.reset();
+        setTimeout(() => setStatus(''), 5000);
+      } else {
+        setStatus('error');
+      }
+    } catch (error) {
+      setStatus('error');
+    }
+  };
+
   return (
     <section id="contact">
       <div className="container">
@@ -93,9 +127,7 @@ const Contact = () => {
             variants={fadeUpVariant}
             transition={{ delay: 0.1 }}
           >
-            <form className="contact-form" id="contact-form" action="https://formsubmit.co/nis2008hant5kumar@gmail.com" method="POST">
-              <input type="hidden" name="_captcha" value="false" />
-              <input type="hidden" name="_template" value="table" />
+            <form className="contact-form" id="contact-form" onSubmit={handleSubmit}>
               <div className="form-row">
                 <div className="form-group">
                   <label htmlFor="name">Your Name</label>
@@ -115,11 +147,13 @@ const Contact = () => {
                 <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
               </div>
               <div className="form-submit">
-                <button type="submit" className="btn btn-primary">
+                <button type="submit" className="btn btn-primary" disabled={status === 'sending'} style={{ opacity: status === 'sending' ? 0.7 : 1 }}>
                   <Send size={18} />
-                  Send Message
+                  {status === 'sending' ? 'Sending...' : 'Send Message'}
                 </button>
               </div>
+              {status === 'success' && <p style={{ color: '#10b981', marginTop: '16px', textAlign: 'center', fontWeight: '500' }}>Message sent successfully!</p>}
+              {status === 'error' && <p style={{ color: '#ef4444', marginTop: '16px', textAlign: 'center', fontWeight: '500' }}>Oops! There was a problem submitting your form.</p>}
             </form>
           </motion.div>
         </div>
