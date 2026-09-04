@@ -1178,6 +1178,7 @@
 
 .form-group input,
 .form-group textarea {
+  width: 100%;
   padding: 14px 16px;
   border: 1px solid var(--glass-border);
   border-radius: 10px;
