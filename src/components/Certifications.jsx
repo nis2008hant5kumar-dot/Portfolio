@@ -84,7 +84,7 @@ const Certifications = () => {
             </div>
           </motion.div>
 
-          {/* Cert 4 - Python Course Page 1 */}
+          {/* Cert 4 - Python Course */}
           <motion.div 
             className="glass-card cert-card"
             initial="hidden"
@@ -93,33 +93,13 @@ const Certifications = () => {
             variants={fadeUpVariant}
             transition={{ delay: 0.3 }}
           >
-            <div className="cert-image-wrapper" onClick={() => setSelectedImg('/assets/cert-python-1.jpg')} style={{cursor: 'pointer'}}>
-              <img src="/assets/cert-python-1.jpg" alt="Saylor Academy CS105 Page 1" loading="lazy" onError={(e) => { e.target.src = 'https://via.placeholder.com/600x400?text=Please+add+cert-python-1.jpg+to+public/assets' }} />
+            <div className="cert-image-wrapper" onClick={() => setSelectedImg('/assets/cert-python-2.jpg')} style={{cursor: 'pointer'}}>
+              <img src="/assets/cert-python-2.jpg" alt="Saylor Academy CS105" loading="lazy" onError={(e) => { e.target.src = 'https://via.placeholder.com/600x400?text=Please+add+cert-python-2.jpg+to+public/assets' }} />
               <div className="cert-image-overlay"></div>
             </div>
             <div className="cert-body">
               <p className="cert-issuer">Saylor Academy</p>
               <h3>CS105: Introduction to Python</h3>
-              <p className="cert-date">September 2026</p>
-            </div>
-          </motion.div>
-
-          {/* Cert 4.5 - Python Course Page 2 */}
-          <motion.div 
-            className="glass-card cert-card"
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-            variants={fadeUpVariant}
-            transition={{ delay: 0.35 }}
-          >
-            <div className="cert-image-wrapper" onClick={() => setSelectedImg('/assets/cert-python-2.jpg')} style={{cursor: 'pointer'}}>
-              <img src="/assets/cert-python-2.jpg" alt="Saylor Academy CS105 Page 2" loading="lazy" onError={(e) => { e.target.src = 'https://via.placeholder.com/600x400?text=Please+add+cert-python-2.jpg+to+public/assets' }} />
-              <div className="cert-image-overlay"></div>
-            </div>
-            <div className="cert-body">
-              <p className="cert-issuer">Saylor Academy</p>
-              <h3>CS105: Introduction to Python (Details)</h3>
               <p className="cert-date">Grade: 96.00% · 41 Hours</p>
             </div>
           </motion.div>

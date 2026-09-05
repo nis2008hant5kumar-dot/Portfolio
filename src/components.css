@@ -87,9 +87,9 @@
   width: 20px;
 }
 
-.nav-cta {
+.nav-links a.nav-cta {
   margin-left: 12px;
-  color: #ffffff; /* Improved visibility */
+  color: #ffffff !important;
   font-weight: 700;
 }
 

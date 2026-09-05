@@ -29,19 +29,6 @@ const Achievements = () => {
             viewport={{ once: true, amount: 0.2 }}
             variants={fadeUpVariant}
           >
-            <span className="achievement-icon">🏆</span>
-            <h3>Top 3 in School Academics</h3>
-            <p>Ranked among the top 3 students in school academics, demonstrating consistent academic excellence and dedication to learning.</p>
-          </motion.div>
-
-          <motion.div 
-            className="glass-card achievement-card"
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-            variants={fadeUpVariant}
-            transition={{ delay: 0.1 }}
-          >
             <span className="achievement-icon">⚡</span>
             <h3>Real-World IoT Project</h3>
             <p>Successfully developed and deployed the Smart Sentinel Node System — a real-world IoT safety project addressing electrical hazard prevention.</p>
@@ -53,7 +40,7 @@ const Achievements = () => {
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
             variants={fadeUpVariant}
-            transition={{ delay: 0.2 }}
+            transition={{ delay: 0.1 }}
           >
             <span className="achievement-icon">📚</span>
             <h3>Continuous Technical Learning</h3>
