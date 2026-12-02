@@ -692,14 +692,18 @@
    ========================================================== */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 28px;
+  align-items: stretch;
 }
 
 .project-card {
   border-radius: var(--card-radius-lg);
   overflow: hidden;
   padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
 
 .project-image {
@@ -725,6 +729,62 @@
   color: var(--primary);
   position: relative;
   overflow: hidden;
+  flex-shrink: 0;
+}
+
+.project-image-placeholder.accent-blue-purple {
+  background: linear-gradient(135deg, rgba(79, 125, 245, 0.16), rgba(108, 99, 255, 0.14));
+}
+
+.project-image-placeholder.accent-cyan-blue {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.16), rgba(79, 125, 245, 0.14));
+}
+
+.project-image-placeholder.accent-purple-cyan {
+  background: linear-gradient(135deg, rgba(108, 99, 255, 0.16), rgba(0, 212, 255, 0.14));
+}
+
+.project-icon-badge {
+  position: relative;
+  z-index: 1;
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 15, 40, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+[data-theme="light"] .project-icon-badge {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(79, 125, 245, 0.2);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.project-image-placeholder.accent-blue-purple .project-icon-badge {
+  color: var(--primary-light);
+  border-color: rgba(79, 125, 245, 0.35);
+  box-shadow: 0 0 28px rgba(79, 125, 245, 0.25);
+}
+
+.project-image-placeholder.accent-cyan-blue .project-icon-badge {
+  color: var(--accent);
+  border-color: rgba(0, 212, 255, 0.35);
+  box-shadow: 0 0 28px rgba(0, 212, 255, 0.25);
+}
+
+.project-image-placeholder.accent-purple-cyan .project-icon-badge {
+  color: #a78bfa;
+  border-color: rgba(108, 99, 255, 0.35);
+  box-shadow: 0 0 28px rgba(108, 99, 255, 0.25);
+}
+
+.project-card:hover .project-icon-badge {
+  transform: scale(1.08) translateY(-2px);
 }
 
 .project-image-placeholder::before {
@@ -745,11 +805,15 @@
 
 .project-body {
   padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
 .project-tag-row {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 12px;
 }
@@ -773,6 +837,12 @@
   background: rgba(79, 125, 245, 0.1);
   color: var(--primary-light);
   border: 1px solid rgba(79, 125, 245, 0.2);
+}
+
+.project-type-tag.purple {
+  background: rgba(108, 99, 255, 0.1);
+  color: #a78bfa;
+  border: 1px solid rgba(108, 99, 255, 0.2);
 }
 
 .project-body h3 {
@@ -801,7 +871,9 @@
 
 .project-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 12px;
+  margin-top: auto;
 }
 
 .project-link {
@@ -1307,6 +1379,12 @@
    ========================================================== */
 
 /* Tablet */
+@media (max-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 968px) {
   .hero-content {
     flex-direction: column-reverse;
