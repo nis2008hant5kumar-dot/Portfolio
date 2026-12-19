@@ -80,7 +80,7 @@ const Education = () => {
               <h3>Secondary (Class X)</h3>
               <p className="edu-institution">Gurukul Senior Secondary School</p>
               <div className="edu-details">
-                <span><Award size={16} /> Percentage: 79%</span>
+                <span><Award size={16} /> Percentage: 72%</span>
                 <span><MapPin size={16} /> Bihar, Samastipur - 808104</span>
               </div>
             </div>
