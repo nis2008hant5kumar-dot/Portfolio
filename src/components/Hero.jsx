@@ -54,11 +54,11 @@ const Hero = () => {
             I build innovative technology solutions — from IoT safety systems to web applications — while pursuing B.Tech in Computer Science at Lovely Professional University.
           </p>
           <div className="hero-buttons">
-            <a href="/assets/resume.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+            <a href="/assets/Nishant_Kumar_Resume.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
               <Eye size={18} />
               View Resume
             </a>
-            <a href="/assets/resume.pdf" download="Nishant_Kumar_Resume.pdf" className="btn btn-outline">
+            <a href="/assets/Nishant_Kumar_Resume.pdf" download="Nishant_Kumar_Resume.pdf" className="btn btn-outline">
               <Download size={18} />
               Download Resume
             </a>
